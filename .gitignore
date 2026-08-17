@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+mlx-env/
+venv/
+
+# Ortam değişkenleri
+.env
+
+# Üretilen dosyalar
+generated_docs/
+rag_db/
+outputs/
+adapters/
+*.gguf
+
+# Xcode
+DerivedData/
+*.xcuserstate
+xcuserdata/
+
+# macOS
+.DS_Store

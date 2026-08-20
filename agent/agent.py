@@ -1,21 +1,3 @@
-"""
-agent.py — Belge Üretim Asistanı Ana Modülü
-
-Sorumlulukları:
-  1) Belge tipi tespiti (intent detection)
-  2) RAG: şirket/kullanıcı bilgilerini local Chroma DB'den çekme
-  3) Kural mimarisi: her belge tipi için sabit sistem talimatı
-  4) OpenRouter üzerinden LLM çağrısı (API key .env'den okunur)
-  5) JSON şema validasyonu
-
-Kullanım:
-    from agent import generate_document
-    result = generate_document(
-        prompt="şirketim için bir e-fatura oluştur, alıcı: ABC Ltd, tutar: 5000 TL",
-        user_id="user_123",
-    )
-"""
-
 import os
 import json
 import re

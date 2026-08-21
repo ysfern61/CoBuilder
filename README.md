@@ -187,8 +187,11 @@ uvicorn server:app --reload --host 0.0.0.0 --port 8000
        <true/>
    </dict>
    ```
-4. `Cmd + R` ile çalıştır.
-5. **"Üretim"** sekmesinden bir istek yaz, formatı seç (PDF/Word/Excel), gönder.
+4. `MicrosoftCoBuilder/GoogleService-Info.plist` dosyasını, kendi Firebase projenden indirip ekle:
+   - [Firebase Console](https://console.firebase.google.com) → proje oluştur/seç → iOS uygulaması ekle → `GoogleService-Info.plist`'i indir → `MicrosoftCoBuilder/` klasörüne koy.
+   - Bu dosya repoya dahil değildir (`.gitignore`'da), her geliştirici kendi Firebase projesiyle çalışır.
+5. `Cmd + R` ile çalıştır.
+6. **"Üretim"** sekmesinden bir istek yaz, formatı seç (PDF/Word/Excel), gönder.
 
 ---
 
